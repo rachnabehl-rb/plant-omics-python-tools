@@ -1,6 +1,6 @@
 # plant-omics-python-tools
 
-Python scripts I wrote during my PhD (TUM / Helmholtz Munich) to structure annotation data and prepare phenotyping images for analysis.
+Python scripts I adapted and extended during my PhD (TUM / Helmholtz Munich) to structure annotation data and prepare phenotyping images for analysis.
 
 ## Contents
 
@@ -35,6 +35,10 @@ python scripts/crop_plants.py Tray_306.png --box 520,10,840,330 --box 300,10,620
 ## Requirements
 
 Python 3.9+, pandas, Pillow.
+
+## Acknowledgements
+
+The Mercator parsing code is adapted from a colleague's notebook (Vanda Marosi).
 
 ## Author
 
